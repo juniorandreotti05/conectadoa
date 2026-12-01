@@ -4,25 +4,105 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
   font-family: Arial, sans-serif;
   background: #f2f5f3;
   color: #26352b;
 }
 
-#app {
-  max-width: 700px;
-  margin: 100px auto;
-  padding: 35px;
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 35px;
   background: white;
-  border-radius: 10px;
+  border-radius: 14px;
   text-align: center;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.09);
 }
 
 h1 {
+  margin-bottom: 8px;
+  color: #287a48;
+  font-size: 32px;
+}
+
+.subtitulo {
+  margin-bottom: 30px;
+  color: #68766d;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  margin-bottom: 7px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 13px;
+  border: 1px solid #d5ded8;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #287a48;
+  border-color: transparent;
+}
+
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #287a48;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e6038;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#mensagem {
+  min-height: 20px;
+  color: #c0392b;
+  font-size: 14px;
+  text-align: center;
+}
+
+#area-usuario h2 {
   color: #287a48;
 }
 
-p {
-  font-size: 18px;
+#area-usuario p {
+  margin-bottom: 20px;
+}
+
+.rodape {
+  margin-top: 30px;
+  color: #89958d;
+  font-size: 12px;
+}
+
+[hidden] {
+  display: none !important;
 }
